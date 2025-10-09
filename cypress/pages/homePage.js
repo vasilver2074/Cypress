@@ -1,5 +1,13 @@
 export class HomePage {
 
+  goToPlaywrightPage() {
+     cy.visit("https://playwright.dev/");
+  }
+
+  goToSaucedemoPage() {
+    cy.visit("https://www.saucedemo.com/");
+  }
+  
   getPlaywrightLogo(logoText) {
     cy.get(".navbar__title")
       .should("exist")
